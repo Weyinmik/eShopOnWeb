@@ -9,7 +9,7 @@ env:
   LOCATION: eastus2
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 75cb6b4b-867f-46ce-ae12-71952e1446f8
-  WEBAPP-NAME: eshoponweb-webapp56571214
+  WEBAPP-NAME: eshoponweb-webapp56571214 
 
 
 jobs:
